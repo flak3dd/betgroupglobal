@@ -1,0 +1,95 @@
+{
+  "name": "BetGroupGlobal - Gift Card Gaming Platform",
+  "short_name": "BetGroupGlobal",
+  "description": "Transform gift cards into dynamic gaming assets. Join betting groups, win rewards, and experience the future of social commerce.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#18181b",
+  "theme_color": "#ed6b2b",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["games", "entertainment", "finance"],
+  "icons": [
+    {
+      "src": "/file.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/file.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/file.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-desktop.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop view of BetGroupGlobal platform"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile view of BetGroupGlobal platform"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Join Betting Group",
+      "short_name": "Join Group",
+      "description": "Quickly join a betting group",
+      "url": "/?action=join",
+      "icons": [
+        {
+          "src": "/file.svg",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Check Rewards",
+      "short_name": "Rewards",
+      "description": "View your rewards and winnings",
+      "url": "/?action=rewards",
+      "icons": [
+        {
+          "src": "/file.svg",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+betgroup",
+      "url": "/?protocol=%s"
+    }
+  ],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
